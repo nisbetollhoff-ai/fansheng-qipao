@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>范笙旗袍 | FANSHENG QIPAO</title>
+    <meta name="description" content="范笙旗袍产品相册" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="品牌导航">
+        <span class="brand-mark">FANSHENG</span>
+        <a href="#catalog">Catalog</a>
+      </nav>
+      <section class="hero-copy" aria-label="范笙旗袍">
+        <p class="eyebrow">FANSHENG QIPAO</p>
+        <h1>范笙旗袍</h1>
+      </section>
+      <a class="scroll-cue" href="#catalog" aria-label="进入目录">Explore</a>
+    </header>
+
+    <main id="catalog" class="catalog">
+      <section class="catalog-head">
+        <div>
+          <p class="section-kicker">Curated Collection</p>
+          <h2>按面料浏览</h2>
+        </div>
+        <p class="catalog-count" id="catalogCount"></p>
+      </section>
+      <div class="tools">
+        <div class="filters" id="filters" aria-label="面料筛选"></div>
+        <label class="search">
+          <span>编号搜索</span>
+          <input id="searchInput" type="search" inputmode="numeric" placeholder="例如 102" />
+        </label>
+      </div>
+      <section class="grid" id="productGrid" aria-live="polite"></section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="关闭">×</button>
+      <div class="lightbox-panel" role="dialog" aria-modal="true" aria-label="旗袍照片浏览">
+        <div class="gallery-stage">
+          <button class="gallery-nav prev" type="button" aria-label="上一张">‹</button>
+          <img class="gallery-image" alt="" />
+          <button class="gallery-nav next" type="button" aria-label="下一张">›</button>
+        </div>
+        <div class="gallery-meta">
+          <div>
+            <p class="gallery-kicker" id="galleryCounter"></p>
+            <h3 id="galleryTitle"></h3>
+            <p id="galleryDetails"></p>
+          </div>
+          <div class="gallery-thumbs" id="galleryThumbs" aria-label="照片缩略图"></div>
+        </div>
+      </div>
+    </div>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
